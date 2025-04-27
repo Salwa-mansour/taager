@@ -5,9 +5,26 @@
 | cart.items_count | int     |                                 |
 | cart.total       | string  | Formatted total ex: "١٠٠ ر.س"   |
 #}
+
 <header class="store-header">
-  {% if important_links %}
-  <salla-menu source="footer" topnav></salla-menu>
-{% endif %}
-<h1>{% important_links %}</h1>
+  <div class="flex items-center">
+    <a class="lg:hidden mburger mburger--collapse leading-none rtl:ml-4 ltr:mr-4" href="#mobile-menu" aria-label="Open-menu">
+      <i class="sicon-menu text-primary text-2xl"></i>
+    </a>
+    <a class="navbar-brand" href="{{ store.url }}">
+        <img fetchpriority="high" width="100%" height="100%" loading="eager" src="{{ store.logo }}" alt="{{ store.name }} logo">
+        {% if is_page('index') %}
+          <h1 class="sr-only">{{ store.name }}</h1>
+        {% else %}
+          <h2 class="sr-only">{{ store.name }}</h2>
+        {% endif %}
+    </a>
+    <div style="outline: 3px solid red;">
+         <custom-main-menu></custom-main-menu>
+  
+         <salla-contacts is-header={true} ></salla-contacts>
+         <salla-search inline ></salla-search>
+    </div>
+  
+</div>
 </header>
