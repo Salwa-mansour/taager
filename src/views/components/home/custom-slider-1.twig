@@ -3,12 +3,12 @@
 <!-- Basic Salla Slider component Usage -->
 <salla-slider id="thumbs" show-controls="true" type="thumbs">
     <div slot="items">
-        <img src="https://picsum.photos/600/400?"  >
+      
       {% for slide in component.custom-slider-1-fields %}
         <div>
-               <img src="https://picsum.photos/600/400?"  >
-               <h1>{{slide.custom-slider-title}}</h1>
-               <p>{{slide.custom-slider_discrption}}</p>
+               <img src={{slide.slide-image}}  >
+               <h1>{{slide.slide-title}}</h1>
+               <p>{{slide.slide-description}}</p>
         </div>
    
     {% endfor %}
