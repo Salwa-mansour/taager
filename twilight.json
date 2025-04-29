@@ -983,7 +983,7 @@
                     "icon": "sicon-list-add",
                     "fields": [
                         {
-                            "id": "custom-slider-1-fields.slide-title",
+                            "id": "custom-slider-1-fields.kkk-title",
                             "type": "string",
                             "format": "text",
                             "label": "String",
@@ -998,7 +998,7 @@
                             "maxLength": 30
                         },
                         {
-                            "id": "custom-slider-1-fields.slide-discription",
+                            "id": "custom-slider-1-fields.mmm-discrption",
                             "type": "string",
                             "format": "textarea",
                             "label": "Text Area",
@@ -1013,7 +1013,7 @@
                             "maxLength": 255
                         },
                         {
-                            "id": "custom-slider-1-fields.slide-image",
+                            "id": "custom-slider-1-fields.mmm-slide-image",
                             "type": "string",
                             "format": "image",
                             "label": "Image",
