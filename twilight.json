@@ -971,7 +971,65 @@
             "title": "custom-slider-1",
             "icon": "sicon-store",
             "path": "home.custom-slider-1",
-            "fields": []
+            "fields": [
+                {
+                    "id": "custom-slider-1-fields",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "custom-slider-1",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "custom-slider-1-fields.custom-slider-image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "Image",
+                            "description": "image for the slider",
+                            "labelHTML": "image",
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": true
+                        }
+                    ],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": 5
+                },
+                {
+                    "id": "custom-slider-title",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "image title",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Your text here",
+                    "icon": "sicon-typography",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": 20,
+                    "maxLength": 255
+                },
+                {
+                    "id": "custom-slider_discrption",
+                    "type": "string",
+                    "format": "textarea",
+                    "label": "slide discrption",
+                    "description": null,
+                    "labelHTML": null,
+                    "placeholder": "Your text here",
+                    "icon": "sicon-typography",
+                    "value": null,
+                    "multilanguage": false,
+                    "required": false,
+                    "minLength": 20,
+                    "maxLength": 255
+                }
+            ]
         }
     ],
     "support_url": "https://example.com",
