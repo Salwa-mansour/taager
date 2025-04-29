@@ -983,7 +983,25 @@
                     "icon": "sicon-list-add",
                     "fields": [
                         {
-                            "id": "custom-slider-1-fields.custom-slider-image",
+                            "id": "custom-slider-1-fields.slide-title",
+                            "type": "static",
+                            "format": "title",
+                            "label": "Title",
+                            "value": null,
+                            "variant": "h1",
+                            "icon": "sicon-format-text"
+                        },
+                        {
+                            "id": "custom-slider-1-fields.slide-description",
+                            "type": "static",
+                            "format": "description",
+                            "label": "Description",
+                            "value": null,
+                            "variant": "h1",
+                            "icon": "sicon-format-size"
+                        },
+                        {
+                            "id": "custom-slider-1-fields.slide-image",
                             "type": "string",
                             "format": "image",
                             "label": "Image",
@@ -998,36 +1016,6 @@
                     "value": [],
                     "minLength": 1,
                     "maxLength": 5
-                },
-                {
-                    "id": "custom-slider-title",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "image title",
-                    "description": null,
-                    "labelHTML": null,
-                    "placeholder": "Your text here",
-                    "icon": "sicon-typography",
-                    "value": null,
-                    "multilanguage": false,
-                    "required": false,
-                    "minLength": 20,
-                    "maxLength": 255
-                },
-                {
-                    "id": "custom-slider_discrption",
-                    "type": "string",
-                    "format": "textarea",
-                    "label": "slide discrption",
-                    "description": null,
-                    "labelHTML": null,
-                    "placeholder": "Your text here",
-                    "icon": "sicon-typography",
-                    "value": null,
-                    "multilanguage": false,
-                    "required": false,
-                    "minLength": 20,
-                    "maxLength": 255
                 }
             ]
         }
