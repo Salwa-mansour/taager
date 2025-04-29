@@ -984,21 +984,33 @@
                     "fields": [
                         {
                             "id": "custom-slider-1-fields.slide-title",
-                            "type": "static",
-                            "format": "title",
-                            "label": "Title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "String",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
                             "value": null,
-                            "variant": "h1",
-                            "icon": "sicon-format-text"
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": 6,
+                            "maxLength": 30
                         },
                         {
-                            "id": "custom-slider-1-fields.slide-description",
-                            "type": "static",
-                            "format": "description",
-                            "label": "Description",
+                            "id": "custom-slider-1-fields.slide-discription",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "Text Area",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "Your text here",
+                            "icon": "sicon-typography",
                             "value": null,
-                            "variant": "h1",
-                            "icon": "sicon-format-size"
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": 20,
+                            "maxLength": 255
                         },
                         {
                             "id": "custom-slider-1-fields.slide-image",
