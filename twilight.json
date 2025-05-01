@@ -1030,6 +1030,13 @@
                     "maxLength": 5
                 }
             ]
+        },
+        {
+            "key": "9ed2b93f-8837-498c-8fd7-5149896f7800",
+            "title": "custom-slider-2",
+            "icon": "sicon-store",
+            "path": "home.custom-slider-2",
+            "fields": []
         }
     ],
     "support_url": "https://example.com",
