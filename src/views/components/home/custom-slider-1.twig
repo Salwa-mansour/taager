@@ -1,25 +1,18 @@
 <h1>hello there</h1>
 
 <!-- Basic Salla Slider component Usage -->
-<salla-slider id="thumbs" show-controls="true" type="thumbs">
+<salla-slider id="custom-slider-1-{{ position }}-slider" show-controls="true" type="thumbs">
     <div slot="items">
       
       {% for slide in component.custom-slider-1-fields %}
         <div>
-               <img src={{ custom-slider-1-fields.slide-image }} alt="fsdfsa" >
+               <img src={{ slide.slide-image }} alt="fsdfsa" >
                <h1>{{slide.slide-title}}</h1>
                <p>{{slide.slide-discrption}}</p>
         </div>
    
     {% endfor %}
-    {% for index, banner in component.banners %}
-    <a  href="{{banner.url}}" aria-label={{banner.title ? banner.title : 'square-banner-' ~ index }} class="banner-entry lazy {{banner.title ? 'has-overlay' : ''}} {{ component.banners|length <= 3 ? "h-lg-banner" : "h-banner" }}" data-bg="{{ banner.image }}">
-        <article class="banner-entry__text text-with-border">
-            <h3 class="banner__title font-bold mb-1 leading-6">{{banner.title}}</h3>
-            <p class="banner__description">{{banner.description}}</p>
-        </article>
-    </a>
-{% endfor %}
+ 
     </div>
    
   </salla-slider>
