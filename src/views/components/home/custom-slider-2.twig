@@ -2,11 +2,11 @@
 
     <section style="width:500px;height:500px;background:gray">
 
-        {% for slide in component.custom-slider-2 %}
+      	{% for index, item in component.items %}
         <div>
-            <h1>{{ slide.title }}</h1>
-            <p>{{slide.discription}}</p>
-            <img src="{{slide.image}}" alt="">
+            <h1>{{ item.title }}</h1>
+            <p>{{item.discription}}</p>
+            <img src="{{item.image}}" alt="">
         </div>
         {% endfor %} 
     </section>
