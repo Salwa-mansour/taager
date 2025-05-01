@@ -1,1 +1,15 @@
-<h2>costom slider 2</h2>
+<div>costom slider 2 custom-slider-2
+
+    <section style="width:500px;height:500px;background:gray">
+
+        {% for slide in component.custom-slider-2 %}
+        <div>
+            <h1>{{ slide.title }}</h1>
+            <p>{{slide.discription}}</p>
+            <img src="{{slide.image}}" alt="">
+        </div>
+        {% endfor %} 
+    </section>
+
+</div>
+
