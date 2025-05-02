@@ -1021,7 +1021,65 @@
             "title": "custom-slider-3",
             "icon": "sicon-store",
             "path": "home.custom-slider-3",
-            "fields": []
+            "fields": [
+                {
+                    "id": "feilds",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "Collection",
+                    "description": "slide",
+                    "labelHTML": null,
+                    "item_label": "slide",
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "feilds.title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "String",
+                            "description": "title",
+                            "labelHTML": "title",
+                            "placeholder": "Placeholder text ..",
+                            "icon": "sicon-format-text-alt",
+                            "value": "title",
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": 6,
+                            "maxLength": 30
+                        },
+                        {
+                            "id": "feilds.text_area",
+                            "type": "string",
+                            "format": "textarea",
+                            "label": "Text Area",
+                            "description": "discription",
+                            "labelHTML": "discription",
+                            "placeholder": "Your text here",
+                            "icon": "sicon-typography",
+                            "value": "discription",
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": "10",
+                            "maxLength": 255
+                        },
+                        {
+                            "id": "feilds.image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "Image",
+                            "description": null,
+                            "labelHTML": null,
+                            "placeholder": "e.g. https://hostname.com/image.png",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        }
+                    ],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": 5
+                }
+            ]
         }
     ],
     "support_url": "https://example.com",
