@@ -1015,6 +1015,13 @@
                     "required": false
                 }
             ]
+        },
+        {
+            "key": "48b60c10-16e9-4f1d-8e2a-d78fb375eafe",
+            "title": "custom-slider-3",
+            "icon": "sicon-store",
+            "path": "home.custom-slider-3",
+            "fields": []
         }
     ],
     "support_url": "https://example.com",
