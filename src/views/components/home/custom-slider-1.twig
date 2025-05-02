@@ -1,18 +1,14 @@
 <h1>hello </h1>
 
 <!-- Basic Salla Slider component Usage -->
-<salla-slider id="custom-slider-1-{{ position }}-slider" show-controls="true" type="thumbs">
-    <div slot="items">
-      
-      {% for slide in component.fields %}
+ 
+      {% for slide in component.custom_slider_1_fields %}
         <div>
-               <img src={{ slide.slide-image }} alt="fsdfsa" >
-               <h1>{{slide.slide-title}}</h1>
-               <p>{{slide.slide-discrption}}</p>
+               <img src={{ slide.slide_image }} alt="fsdfsa" >
+               <h1>{{slide.slide_title}}</h1>
+               <p>{{slide.slide_discrption}}</p>
         </div>
    
     {% endfor %}
  
-    </div>
    
-  </salla-slider>
