@@ -1,9 +1,15 @@
 <h1>slider 3</h1>
+{# componet represts file name (should be the same name of salla component in twilight.json,, feild names should not contain - or spaces) #}
+<salla-slider id="thumbs" show-controls="true" type="thumbs">
+    <div slot="items"  >
+        {% for index, item in component.feilds %}
 
-{% for index, item in component.feilds %}
-    <div>
-        <h1>{{ item.title}}</h1>
-        <p>{{ item.text_area}}</p>
-        <img src="{{item.image}}" alt="">
+            <div >
+                <h1>{{ item.title}}</h1>
+                <p>{{ item.text_area}}</p>
+                <img src="{{item.image}}" alt="">
+            </div>
+
+        {% endfor  %}
     </div>
-{% endfor  %}
+</salla-slider>
