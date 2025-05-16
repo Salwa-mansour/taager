@@ -1149,7 +1149,7 @@
             "key": "296cb272-7a50-4320-9f0b-ea291ff21792",
             "title": "productIconList",
             "icon": "sicon-store",
-            "path": "product.product_icon_list",
+            "path": "product.productIconList",
             "fields": [
                 {
                     "id": "items",
