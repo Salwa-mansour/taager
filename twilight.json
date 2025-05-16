@@ -1150,7 +1150,64 @@
             "title": "productIconList",
             "icon": "sicon-store",
             "path": "product.product_icon_list",
-            "fields": []
+            "fields": [
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "المميزات",
+                    "description": "المميزات",
+                    "labelHTML": null,
+                    "item_label": "المميزات",
+                    "icon": "sicon-list-add",
+                    "fields": [
+                        {
+                            "id": "items.icon",
+                            "type": "string",
+                            "format": "icon",
+                            "label": "الايقونه",
+                            "description": "الايقونه",
+                            "labelHTML": null,
+                            "icon": "sicon-user-circle",
+                            "value": "sicon-store",
+                            "required": false
+                        },
+                        {
+                            "id": "items.title",
+                            "type": "string",
+                            "format": "text",
+                            "label": "العنوان",
+                            "description": "العنوان",
+                            "labelHTML": null,
+                            "placeholder": "العنوان",
+                            "icon": "sicon-format-text-alt",
+                            "value": "العنوان",
+                            "multilanguage": true,
+                            "required": false,
+                            "minLength": 6,
+                            "maxLength": "20"
+                        },
+                        {
+                            "id": "items.description",
+                            "type": "string",
+                            "format": "text",
+                            "label": "الوصف",
+                            "description": "الوصف",
+                            "labelHTML": null,
+                            "placeholder": "الوصف",
+                            "icon": "sicon-format-text-alt",
+                            "value": "الوصف",
+                            "multilanguage": false,
+                            "required": false,
+                            "minLength": 6,
+                            "maxLength": "4=0"
+                        }
+                    ],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": "6"
+                }
+            ]
         }
     ],
     "support_url": "https://example.com",
