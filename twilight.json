@@ -1080,6 +1080,13 @@
                     "maxLength": 5
                 }
             ]
+        },
+        {
+            "key": "da4e2601-99c1-4e6b-be9b-a88dff0b2de9",
+            "title": "IconList",
+            "icon": "sicon-store",
+            "path": "home.iconList",
+            "fields": []
         }
     ],
     "support_url": "https://example.com",
