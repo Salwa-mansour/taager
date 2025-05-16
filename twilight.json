@@ -1086,7 +1086,63 @@
             "title": "IconList",
             "icon": "sicon-store",
             "path": "home.iconList",
-            "fields": []
+            "fields": [
+                {
+                    "id": "items",
+                    "type": "collection",
+                    "format": "collection",
+                    "label": "Collection",
+                    "description": null,
+                    "labelHTML": null,
+                    "item_label": null,
+                    "icon": "sicon-list-add",
+                    "fields": [],
+                    "value": [],
+                    "minLength": 1,
+                    "maxLength": 5
+                },
+                {
+                    "id": "icon",
+                    "type": "string",
+                    "format": "icon",
+                    "label": "Icon Picker",
+                    "description": "الايقونة",
+                    "labelHTML": null,
+                    "icon": "sicon-user-circle",
+                    "value": "sicon-store",
+                    "required": false
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "format": "text",
+                    "label": "String",
+                    "description": "العنوان",
+                    "labelHTML": null,
+                    "placeholder": "العنوان",
+                    "icon": "sicon-format-text-alt",
+                    "value": null,
+                    "multilanguage": true,
+                    "required": false,
+                    "minLength": 6,
+                    "maxLength": 30
+                },
+                {
+                    "id": "description",
+                    "type": "string",
+                    "format": "text",
+                    "label": "String 1",
+                    "description": "الوصف",
+                    "labelHTML": null,
+                    "placeholder": "الوصف",
+                    "icon": "sicon-format-text-alt",
+                    "value": "الوصف",
+                    "multilanguage": true,
+                    "required": false,
+                    "minLength": "12",
+                    "maxLength": "60"
+                }
+            ]
         }
     ],
     "support_url": "https://example.com",
