@@ -8,7 +8,12 @@ class Home extends BasePage {
         this.initFeaturedTabs();
     }
 
-   
+    /**
+     * used in views/components/home/featured-products-style*.twig
+     */
+    initFeaturedTabs() {
+       
+    }
 }
 
 Home.initiateWhenReady(['index']);
