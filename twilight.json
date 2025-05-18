@@ -1033,6 +1033,22 @@
                     "icon": "sicon-list-add",
                     "fields": [
                         {
+                            "id": "feilds.product",
+                            "type": "items",
+                            "format": "dropdown-list",
+                            "label": "Dropdown List",
+                            "description": "المنتج",
+                            "labelHTML": null,
+                            "icon": "sicon-keyboard_arrow_down",
+                            "selected": [],
+                            "options": [],
+                            "source": "Products",
+                            "multichoice": true,
+                            "searchable": true,
+                            "required": false,
+                            "value": []
+                        },
+                        {
                             "id": "feilds.title",
                             "type": "string",
                             "format": "text",
