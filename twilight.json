@@ -1202,21 +1202,6 @@
                             "required": false,
                             "minLength": 6,
                             "maxLength": "20"
-                        },
-                        {
-                            "id": "items.description",
-                            "type": "string",
-                            "format": "text",
-                            "label": "الوصف",
-                            "description": "الوصف",
-                            "labelHTML": null,
-                            "placeholder": "الوصف",
-                            "icon": "sicon-format-text-alt",
-                            "value": "الوصف",
-                            "multilanguage": false,
-                            "required": false,
-                            "minLength": 6,
-                            "maxLength": "40"
                         }
                     ],
                     "value": [],
