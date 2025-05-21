@@ -336,7 +336,10 @@
                     {% include 'pages.partials.product.options' %}
 
                     {% hook 'product:single.form.end' %}
- {% component 'product.productIconList' %}
+
+{% block productContent %}
+        {% component product %}
+{% endblock %}
                     <section class="flex bg-white p-5 sm:pb-0 rounded-md rounded-b-none">
                         <div class="center-between w-full">
                             <label class="form-label">
