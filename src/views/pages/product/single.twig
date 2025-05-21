@@ -325,7 +325,6 @@
  <div class="outline outline-4 outline-blue-500 p-4 rounded-md">
          
 
-
                     </div>
                 <form class="form product-form" enctype="multipart/form-data" method="post"
                       onsubmit="return salla.form.onSubmit('cart.addItem', event)" >
@@ -337,7 +336,7 @@
                     {% include 'pages.partials.product.options' %}
 
                     {% hook 'product:single.form.end' %}
-
+ {% component 'product.productIconList' %}
                     <section class="flex bg-white p-5 sm:pb-0 rounded-md rounded-b-none">
                         <div class="center-between w-full">
                             <label class="form-label">
@@ -404,7 +403,7 @@
                 </form>
 
                 {% hook 'product:single.description.end' %}
-                  {% component 'product.productIconList' %}
+            
                 <salla-quick-order class="mt-5 md:-mb-2 block"></salla-quick-order>
             </div>
         </div>

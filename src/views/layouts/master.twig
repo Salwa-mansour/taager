@@ -106,10 +106,12 @@
     {% hook 'body:start' %}
     {% component 'header.header' %}
     {% block content %}
-
     {% endblock %}
-        {% hook 'product:single.description.end' %}
-      {% component 'product.productIconList' %}
+
+        {% hook 'product:single.form.end' %}
+   {% block productContent %}
+    {% endblock %}
+     
     {% component 'footer.footer' %}
 </div>
 {% hook 'body:end' %}
