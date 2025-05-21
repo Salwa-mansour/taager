@@ -323,7 +323,9 @@
                    
                 {% endif %}
  <div class="outline outline-4 outline-blue-500 p-4 rounded-md">
-         
+         {# {% block productContent %}
+        {% component product %}
+        {% endblock %} #}
 
                     </div>
                 <form class="form product-form" enctype="multipart/form-data" method="post"
@@ -337,9 +339,7 @@
 
                     {% hook 'product:single.form.end' %}
 
-{% block productContent %}
-        {% component product %}
-{% endblock %}
+
                     <section class="flex bg-white p-5 sm:pb-0 rounded-md rounded-b-none">
                         <div class="center-between w-full">
                             <label class="form-label">
